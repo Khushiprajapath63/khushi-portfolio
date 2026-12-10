@@ -7,7 +7,7 @@ function App() {
       {/* Navigation */}
       <nav className="navbar">
         <a href="#home" className="brand">
-          Khushi R.
+          Khushi R
         </a>
 
         <div className="nav-links">
@@ -53,7 +53,7 @@ function App() {
 
       {/* About */}
       <section id="about" className="section about-section">
-        <p className="eyebrow">03 / BACKGROUND</p>
+        <p className="eyebrow">01 / BACKGROUND</p>
         <h2>A little about me</h2>
 
         <h3>Curious about what happens behind the interface.</h3>
@@ -167,8 +167,6 @@ function App() {
           </div>
         </div>
       </section>
-
-      {/* Skills */}
       <section id="skills" className="section skills-section">
         <p className="eyebrow">04 / SKILLS</p>
         <h2>Technical toolkit</h2>
@@ -181,7 +179,10 @@ function App() {
 
           <div>
             <h3>Backend & databases</h3>
-            <p>Node.js · Express.js · Django · FastAPI · PostgreSQL · MySQL</p>
+            <p>
+              Node.js · Express.js · Django · FastAPI · PostgreSQL · MySQL ·
+              Redis
+            </p>
           </div>
 
           <div>
@@ -195,13 +196,28 @@ function App() {
           </div>
 
           <div>
+            <h3>API development & authentication</h3>
+            <p>REST APIs · Postman · JWT</p>
+          </div>
+
+          <div>
             <h3>Cloud & DevOps</h3>
             <p>AWS Lambda · Docker · Kubernetes</p>
           </div>
 
           <div>
-            <h3>Monitoring & tools</h3>
-            <p>Dash0 · Lumigo · Snyk · Git · GitLab</p>
+            <h3>Monitoring & security tools</h3>
+            <p>Dash0 · Lumigo · Snyk</p>
+          </div>
+
+          <div>
+            <h3>Data engineering</h3>
+            <p>ETL / ELT · Data Pipelines</p>
+          </div>
+
+          <div>
+            <h3>Tools & version control</h3>
+            <p>Git · GitLab</p>
           </div>
         </div>
       </section>
